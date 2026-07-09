@@ -46,3 +46,17 @@ You can also run individual steps of the pipeline:
 - `python -m composio_ops.cli build`
 
 The final generated case study will be available in the `output/index.html` directory.
+
+
+Screenshots of the whole project:-
+<img width="3412" height="1762" alt="Screenshot 2026-07-09 125409" src="https://github.com/user-attachments/assets/50825d18-4cad-464a-8366-82717e1925d1" />
+<img width="3410" height="1795" alt="Screenshot 2026-07-09 125423" src="https://github.com/user-attachments/assets/eae6298e-b350-4cda-8e78-0cd23f39a470" />
+<img width="3257" height="1760" alt="Screenshot 2026-07-09 125451" src="https://github.com/user-attachments/assets/d9a1ef5b-45c8-46b8-b66c-5a15bfcf081b" />
+<img width="3225" height="1715" alt="Screenshot 2026-07-09 125505" src="https://github.com/user-attachments/assets/e70f963d-6c55-4376-bb57-26c7e641ee72" />
+<img width="3462" height="1757" alt="Screenshot 2026-07-09 125229" src="https://github.com/user-attachments/assets/cfc2b9fa-cb4c-4779-8605-f6e7f8925e8c" />
+<img width="3295" height="1787" alt="Screenshot 2026-07-09 125250" src="https://github.com/user-attachments/assets/34fbb342-efb1-4a16-a66a-bc049898831e" />
+<img width="3327" height="1665" alt="Screenshot 2026-07-09 125303" src="https://github.com/user-attachments/assets/1ece6586-dfdf-450a-a40f-ad9bb6cda2e8" />
+<img width="3240" height="1790" alt="Screenshot 2026-07-09 125316" src="https://github.com/user-attachments/assets/9e256626-6044-4485-9c98-45e3a4efb53d" />
+<img width="3452" height="1762" alt="Screenshot 2026-07-09 125328" src="https://github.com/user-attachments/assets/79324cf4-9412-4ad4-a4a2-ee44dbaf5a59" />
+<img width="3412" height="1780" alt="Screenshot 2026-07-09 125341" src="https://github.com/user-attachments/assets/9e0246c0-20a4-43a3-ac9b-deeff874ff46" />
+<img width="3567" height="1767" alt="Screenshot 2026-07-09 125355" src="https://github.com/user-attachments/assets/7f914bdd-5f38-4fd8-9a8c-de5c80e68da5" />
