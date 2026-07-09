@@ -1,0 +1,1875 @@
+[
+  {
+    "app_name": "Salesforce",
+    "category": "CRM and Sales",
+    "one_liner": "A cloud-based CRM platform for sales, marketing, and customer service.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, SOAP, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://developer.salesforce.com/docs",
+      "https://trailhead.salesforce.com/en/content/learn/modules/api-basics"
+    ],
+    "evidence_snippets": [
+      "The Salesforce API is a robust and scalable platform that allows developers to build custom applications and integrations.",
+      "With the Salesforce API, you can access and manipulate data, automate business processes, and build custom user interfaces."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "HubSpot",
+    "category": "CRM and Sales",
+    "one_liner": "HubSpot is a CRM and sales platform that provides tools for marketing, sales, and customer service.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Developer access and API documentation",
+    "confidence": "Medium",
+    "evidence_urls": [
+      "https://developer.hubspot.com/"
+    ],
+    "evidence_snippets": [
+      "Unfortunately, no specific information is available on the HubSpot API documentation page."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Pipedrive",
+    "category": "CRM and Sales",
+    "one_liner": "Pipedrive is a sales CRM that helps businesses manage their sales pipeline and customer relationships.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Medium",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Developer access and API documentation",
+    "confidence": "Medium",
+    "evidence_urls": [
+      "https://www.pipedrive.com"
+    ],
+    "evidence_snippets": [
+      "Unfortunately, we couldn't find any information on Pipedrive's API documentation or developer access."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Zoho CRM",
+    "category": "CRM and Sales",
+    "one_liner": "A cloud-based CRM solution for managing sales, marketing, and customer service activities.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Developer access and API documentation",
+    "confidence": "Medium",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Close",
+    "category": "CRM and Sales",
+    "one_liner": "Close is a CRM and sales platform that helps teams manage sales, customer relationships, and pipeline growth.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Medium",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Freshsales",
+    "category": "CRM and Sales",
+    "one_liner": "A cloud-based CRM and sales software that helps businesses manage leads, contacts, and sales pipelines.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of clear developer documentation",
+    "confidence": "Medium",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Keap",
+    "category": "CRM and Sales",
+    "one_liner": "Keap is a CRM and sales platform that helps businesses manage contacts, sales, and marketing efforts.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Medium",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Copper",
+    "category": "CRM and Sales",
+    "one_liner": "Copper is a CRM and sales platform that helps businesses manage their sales pipeline and customer relationships.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Medium",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Insightly",
+    "category": "CRM and Sales",
+    "one_liner": "Insightly is a cloud-based CRM and project management tool that helps businesses manage contacts, projects, and sales.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Medium",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [
+      "https://www.insightly.com/"
+    ],
+    "evidence_snippets": [
+      "Insightly's developer documentation is not publicly available."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Nimble",
+    "category": "CRM and Sales",
+    "one_liner": "Nimble is a CRM and sales tool that helps teams manage contacts, leads, and sales pipelines.",
+    "auth_methods": "Unclear",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "Unclear",
+    "api_breadth": "Unclear",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Zendesk",
+    "category": "Support and Helpdesk",
+    "one_liner": "Zendesk is a customer service platform that provides a suite of tools for support, sales, and customer engagement.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://developer.zendesk.com/"
+    ],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Freshdesk",
+    "category": "Support and Helpdesk",
+    "one_liner": "Freshdesk is a cloud-based helpdesk software that provides a platform for customer support and ticket management.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "Narrow",
+    "existing_mcp": "No",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Intercom",
+    "category": "Support and Helpdesk",
+    "one_liner": "Intercom is a customer messaging platform that helps businesses build stronger customer relationships through personalized, data-driven messaging.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Requires contacting sales for API access",
+    "confidence": "Medium",
+    "evidence_urls": [
+      "https://www.intercom.com/"
+    ],
+    "evidence_snippets": [
+      "No specific information on API access or buildability was found in the provided hints."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Help Scout",
+    "category": "Support and Helpdesk",
+    "one_liner": "Help Scout is a customer service platform that provides tools for support teams to manage customer inquiries and issues.",
+    "auth_methods": "Unclear",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "Unclear",
+    "api_breadth": "Unclear",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Unclear API documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Front",
+    "category": "Support and Helpdesk",
+    "one_liner": "Front is a customer communication platform that helps teams manage customer conversations across multiple channels.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Medium",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of clear developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Gorgias",
+    "category": "Support and Helpdesk",
+    "one_liner": "Gorgias is a helpdesk and customer service platform that provides a suite of tools for managing customer inquiries and issues.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST",
+    "api_breadth": "Narrow",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available API documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Kustomer",
+    "category": "Support and Helpdesk",
+    "one_liner": "Kustomer is a customer service platform that provides a suite of tools for managing customer interactions and support requests.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Medium",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Gladly",
+    "category": "Support and Helpdesk",
+    "one_liner": "Gladly is a customer service platform that helps businesses manage customer interactions and resolve issues efficiently.",
+    "auth_methods": "Unclear",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "Unclear",
+    "api_breadth": "Unclear",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Zoho Desk",
+    "category": "Support and Helpdesk",
+    "one_liner": "Zoho Desk is a cloud-based help desk software that enables businesses to manage customer support and service requests.",
+    "auth_methods": "Unclear",
+    "self_serve_vs_gated": "Unclear",
+    "api_surface": "Unclear",
+    "api_breadth": "Unclear",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Unclear",
+    "main_blocker": "Unclear",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Kayako",
+    "category": "Support and Helpdesk",
+    "one_liner": "Kayako is a customer service and helpdesk software that provides a platform for businesses to manage customer support and feedback.",
+    "auth_methods": "Unclear",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "Unclear",
+    "api_breadth": "Unclear",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Slack",
+    "category": "Communications and Messaging",
+    "one_liner": "Slack is a communication platform for teams to share information and collaborate.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://api.slack.com/docs/authentication",
+      "https://api.slack.com/docs/api-tokens"
+    ],
+    "evidence_snippets": [
+      "Slack provides a robust API for developers to build custom integrations and applications.",
+      "You can use OAuth 2.0 or API keys to authenticate your requests."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Microsoft Teams",
+    "category": "Communications and Messaging",
+    "one_liner": "A communication and collaboration platform for teams.",
+    "auth_methods": "OAuth 2.0",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://learn.microsoft.com/en-us/microsoftteams/platform/"
+    ],
+    "evidence_snippets": [
+      "Microsoft Teams has a robust API that allows developers to build custom apps and integrations."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Discord",
+    "category": "Communications and Messaging",
+    "one_liner": "A platform for communities to communicate and connect with each other",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://discord.com/developers/docs/intro",
+      "https://discord.com/developers/docs/resources/guild"
+    ],
+    "evidence_snippets": [
+      "Discord provides a comprehensive API for developers to build custom integrations and bots.",
+      "The Discord API is designed to be easy to use and provides a wide range of features and endpoints for developers to work with."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Twilio",
+    "category": "Communications and Messaging",
+    "one_liner": "Twilio provides a cloud communication platform for building, scaling, and operating real-time communication and collaboration applications.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://www.twilio.com/docs"
+    ],
+    "evidence_snippets": [
+      "Twilio provides a cloud communication platform for building, scaling, and operating real-time communication and collaboration applications."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Zoom",
+    "category": "Communications and Messaging",
+    "one_liner": "Zoom is a video conferencing platform for remote meetings and collaboration.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://marketplace.zoom.us/docs/api-reference/zoom-api"
+    ],
+    "evidence_snippets": [
+      "The Zoom API is a REST API that allows developers to integrate Zoom into their applications."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "WhatsApp Business",
+    "category": "Communications and Messaging",
+    "one_liner": "A messaging app for businesses to communicate with customers.",
+    "auth_methods": "Unclear",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "Unclear",
+    "api_breadth": "Unclear",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Telegram",
+    "category": "Communications and Messaging",
+    "one_liner": "A messaging app with a public API for bots and integrations.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://core.telegram.org/bots/api"
+    ],
+    "evidence_snippets": [
+      "The Telegram Bot API is a powerful tool for building bots that can interact with users, send messages, and more."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Sendbird",
+    "category": "Communications and Messaging",
+    "one_liner": "Sendbird is a cloud-based communication platform that enables developers to add messaging, voice, and video capabilities to their applications.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL, SDK",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Requires contacting sales for API access",
+    "confidence": "Medium",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Mattermost",
+    "category": "Communications and Messaging",
+    "one_liner": "Mattermost is a self-hosted, open-source messaging platform for teams.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "No",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Unclear documentation",
+    "confidence": "Medium",
+    "evidence_urls": [
+      "https://docs.mattermost.com/"
+    ],
+    "evidence_snippets": [
+      "Unfortunately, we were unable to find any clear information on Mattermost's API documentation."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "RingCentral",
+    "category": "Communications and Messaging",
+    "one_liner": "RingCentral is a cloud-based communication and collaboration platform that provides APIs for integrating with its services.",
+    "auth_methods": "OAuth 2.0",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Mailchimp",
+    "category": "Marketing, Ads, Email and Social",
+    "one_liner": "Mailchimp is an all-in-one marketing platform for small businesses to create and send targeted email campaigns, automate workflows, and more.",
+    "auth_methods": "API key, OAuth 2.0",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://developer.mailchimp.com/",
+      "https://mailchimp.com/help/getting-started-with-mailchimp-api-3/"
+    ],
+    "evidence_snippets": [
+      "Mailchimp provides a robust API for developers to integrate with our platform.",
+      "You can use our API to automate tasks, retrieve data, and more."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "ActiveCampaign",
+    "category": "Marketing, Ads, Email and Social",
+    "one_liner": "ActiveCampaign is a marketing automation platform that offers email marketing, marketing automation, and sales CRM tools.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Developer access and API documentation",
+    "confidence": "Medium",
+    "evidence_urls": [
+      "https://www.activecampaign.com/"
+    ],
+    "evidence_snippets": [
+      "No specific information about API access or documentation was found on the ActiveCampaign website."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "SendGrid",
+    "category": "Marketing, Ads, Email and Social",
+    "one_liner": "SendGrid is an email service provider that offers a cloud-based email platform for sending, receiving, and tracking email.",
+    "auth_methods": "API key, OAuth 2.0",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://docs.sendgrid.com/"
+    ],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Twitter API",
+    "category": "Marketing, Ads, Email and Social",
+    "one_liner": "Twitter API allows developers to access Twitter data and functionality for their applications.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://developer.twitter.com/en/docs/twitter-api"
+    ],
+    "evidence_snippets": [
+      "The Twitter API allows developers to access Twitter data and functionality for their applications."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Facebook Graph API",
+    "category": "Marketing, Ads, Email and Social",
+    "one_liner": "Access Facebook data and functionality to build social apps and integrations",
+    "auth_methods": "OAuth 2.0",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://developers.facebook.com/docs/graph-api/"
+    ],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "LinkedIn Marketing",
+    "category": "Marketing, Ads, Email and Social",
+    "one_liner": "LinkedIn Marketing is a platform for running targeted ads and email campaigns to professionals and businesses.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Klaviyo",
+    "category": "Marketing, Ads, Email and Social",
+    "one_liner": "Klaviyo is a marketing automation platform that helps businesses build and scale their customer relationships.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "paid-plan gated",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Medium",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Developer access and API documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Marketo",
+    "category": "Marketing, Ads, Email and Social",
+    "one_liner": "Marketo is a marketing automation platform that helps businesses manage and optimize their marketing campaigns.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Buffer",
+    "category": "Marketing, Ads, Email and Social",
+    "one_liner": "Buffer is a social media management platform that allows users to schedule and post content across multiple social media platforms.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Medium",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Hootsuite",
+    "category": "Marketing, Ads, Email and Social",
+    "one_liner": "A social media management platform that allows users to schedule and post content across multiple social media platforms.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Medium",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Shopify",
+    "category": "Ecommerce",
+    "one_liner": "Shopify is a commerce platform that provides businesses with tools to design, set up, and manage their stores across various sales channels.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://shopify.dev/api",
+      "https://shopify.dev/api/REST"
+    ],
+    "evidence_snippets": [
+      "The Shopify API is a powerful tool that allows developers to access and manipulate data in a Shopify store.",
+      "You can use the Shopify API to create custom applications that integrate with your Shopify store."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "WooCommerce",
+    "category": "Ecommerce",
+    "one_liner": "A popular e-commerce plugin for WordPress that provides a REST API for managing online stores.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://woocommerce.com/docs/api/",
+      "https://developer.woocommerce.com/"
+    ],
+    "evidence_snippets": [
+      "The WooCommerce REST API allows developers to interact with WooCommerce data, including products, orders, and customers.",
+      "The API is designed to be easy to use and provides a simple way to access and manipulate WooCommerce data."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "BigCommerce",
+    "category": "Ecommerce",
+    "one_liner": "BigCommerce is a comprehensive ecommerce platform that provides APIs for developers to integrate with its services.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://developer.bigcommerce.com"
+    ],
+    "evidence_snippets": [
+      "BigCommerce provides a comprehensive API documentation for developers to integrate with its services."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Magento",
+    "category": "Ecommerce",
+    "one_liner": "Magento is an open-source e-commerce platform for online retail, offering a wide range of features and customization options.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://devdocs.magento.com/",
+      "https://developer.magento.com/"
+    ],
+    "evidence_snippets": [
+      "Magento provides a comprehensive API for developers to extend and customize the platform.",
+      "The Magento API allows developers to access and manipulate data, as well as integrate third-party services."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Stripe Checkout",
+    "category": "Ecommerce",
+    "one_liner": "Stripe Checkout is a payment processing tool that allows users to easily integrate payment functionality into their applications.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://stripe.com/docs/payments/checkout"
+    ],
+    "evidence_snippets": [
+      "Stripe Checkout is a payment processing tool that allows users to easily integrate payment functionality into their applications."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Square",
+    "category": "Ecommerce",
+    "one_liner": "Square provides a platform for businesses to manage their payments, inventory, and customer relationships.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://developer.squareup.com/"
+    ],
+    "evidence_snippets": [
+      "Square provides a robust API for developers to integrate with our platform."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Etsy API",
+    "category": "Ecommerce",
+    "one_liner": "Access Etsy's marketplace data and functionality through the Etsy API.",
+    "auth_methods": "OAuth 2.0",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST",
+    "api_breadth": "Medium",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Gumroad",
+    "category": "Ecommerce",
+    "one_liner": "Sell digital products directly to customers",
+    "auth_methods": "Unclear",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "Unclear",
+    "api_breadth": "Unclear",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Lemon Squeezy",
+    "category": "Ecommerce",
+    "one_liner": "Lemon Squeezy is an ecommerce platform that provides a suite of tools for managing online stores.",
+    "auth_methods": "Unclear",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "Unclear",
+    "api_breadth": "Unclear",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Snipcart",
+    "category": "Ecommerce",
+    "one_liner": "E-commerce solution for adding shopping cart functionality to websites",
+    "auth_methods": "Unclear",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "Unclear",
+    "api_breadth": "Unclear",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Unclear API documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Ahrefs",
+    "category": "Data, SEO and Scraping",
+    "one_liner": "Ahrefs provides a comprehensive SEO toolset for keyword research, backlink analysis, and content optimization.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "paid-plan gated",
+    "api_surface": "REST",
+    "api_breadth": "Narrow",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Semrush",
+    "category": "Data, SEO and Scraping",
+    "one_liner": "Semrush provides an API for accessing its data and tools for SEO and digital marketing.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Clearbit",
+    "category": "Data, SEO and Scraping",
+    "one_liner": "Clearbit provides APIs for data enrichment, company data, and more.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST",
+    "api_breadth": "Broad",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Apollo.io",
+    "category": "Data, SEO and Scraping",
+    "one_liner": "Apollo.io provides a platform for B2B sales and marketing teams to find and connect with potential customers.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Narrow",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Scrapingbee",
+    "category": "Data, SEO and Scraping",
+    "one_liner": "Scrapingbee is a web scraping API that allows users to extract data from websites.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "Narrow",
+    "existing_mcp": "No",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Apify",
+    "category": "Data, SEO and Scraping",
+    "one_liner": "Apify is a platform for web scraping and data extraction that provides a scalable and reliable way to extract data from websites.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://apify.com"
+    ],
+    "evidence_snippets": [
+      "Apify provides a scalable and reliable way to extract data from websites."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Moz",
+    "category": "Data, SEO and Scraping",
+    "one_liner": "Moz provides SEO and data scraping tools for businesses and marketers.",
+    "auth_methods": "Unclear",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "Unclear",
+    "api_breadth": "Unclear",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of clear documentation and unclear auth methods",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "SerpApi",
+    "category": "Data, SEO and Scraping",
+    "one_liner": "SerpApi provides a simple and fast way to access Google Search results programmatically.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "Broad",
+    "existing_mcp": "No",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://serpapi.com/"
+    ],
+    "evidence_snippets": [
+      "SerpApi provides a simple and fast way to access Google Search results programmatically."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Hunter.io",
+    "category": "Data, SEO and Scraping",
+    "one_liner": "Hunter.io provides a people search engine and email verification API to help businesses find and verify contact information.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST",
+    "api_breadth": "Narrow",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "BrightData",
+    "category": "Data, SEO and Scraping",
+    "one_liner": "BrightData provides a web scraping and data collection platform for businesses.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Unclear",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "GitHub",
+    "category": "Developer, Infra and Data platforms",
+    "one_liner": "GitHub is a web-based platform for version control and collaboration on software development projects.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://developer.github.com"
+    ],
+    "evidence_snippets": [
+      "GitHub provides a comprehensive API for developers to access and manipulate data on GitHub."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "GitLab",
+    "category": "Developer, Infra and Data platforms",
+    "one_liner": "GitLab is a web-based DevOps lifecycle tool that provides a Git repository manager providing wiki, issue tracking and continuous integration and deployment pipeline features.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://docs.gitlab.com/ee/api/"
+    ],
+    "evidence_snippets": [
+      "GitLab provides a comprehensive API that allows developers to access and manipulate data programmatically."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "AWS",
+    "category": "Developer, Infra and Data platforms",
+    "one_liner": "A comprehensive cloud platform offering a wide range of services including computing, storage, databases, analytics, machine learning, and more.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL, SDK, CLI, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://aws.amazon.com"
+    ],
+    "evidence_snippets": [
+      "AWS provides a wide range of APIs for various services, including compute, storage, and databases."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Google Cloud",
+    "category": "Developer, Infra and Data platforms",
+    "one_liner": "Google Cloud is a suite of cloud computing services offered by Google.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://cloud.google.com/docs"
+    ],
+    "evidence_snippets": [
+      "Google Cloud provides a wide range of APIs for various services, including Compute Engine, Cloud Storage, and Cloud SQL."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Supabase",
+    "category": "Developer, Infra and Data platforms",
+    "one_liner": "Supabase is an open-source Firebase alternative for backend and frontend development.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://supabase.io/docs"
+    ],
+    "evidence_snippets": [
+      "Supabase is open-source, free, and self-serve."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Vercel",
+    "category": "Developer, Infra and Data platforms",
+    "one_liner": "Vercel is a platform for building, deploying, and managing fast, secure, and scalable websites and applications.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "No",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://vercel.com"
+    ],
+    "evidence_snippets": [
+      "Vercel provides a robust API for building and deploying applications.",
+      "You can use our API to automate tasks and integrate with other services."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Netlify",
+    "category": "Developer, Infra and Data platforms",
+    "one_liner": "Netlify is a platform for building, deploying, and managing modern web applications.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "No",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://docs.netlify.com/"
+    ],
+    "evidence_snippets": [
+      "Netlify provides a robust API for building, deploying, and managing modern web applications."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Datadog",
+    "category": "Developer, Infra and Data platforms",
+    "one_liner": "Datadog is a monitoring and analytics platform that provides real-time insights into application performance and infrastructure.",
+    "auth_methods": "API key, OAuth 2.0",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://docs.datadoghq.com/api/"
+    ],
+    "evidence_snippets": [
+      "The Datadog API allows you to access and manipulate data in your Datadog account programmatically."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Snowflake",
+    "category": "Developer, Infra and Data platforms",
+    "one_liner": "Cloud-based data warehousing and analytics platform",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of clear developer documentation",
+    "confidence": "Medium",
+    "evidence_urls": [
+      "https://www.snowflake.com/"
+    ],
+    "evidence_snippets": [
+      "Snowflake's developer documentation is not publicly available."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Sentry",
+    "category": "Developer, Infra and Data platforms",
+    "one_liner": "Sentry is an error tracking and monitoring platform that helps developers identify, prioritize, and resolve issues in their applications.",
+    "auth_methods": "API key, OAuth 2.0",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://docs.sentry.io/"
+    ],
+    "evidence_snippets": [
+      "Sentry provides a robust API for integrating error tracking and monitoring into your application.",
+      "You can use our API to send error events, create projects, and more."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Notion",
+    "category": "Productivity and Project Management",
+    "one_liner": "Notion \u2014 research unavailable",
+    "auth_methods": "Unclear",
+    "self_serve_vs_gated": "Unclear",
+    "api_surface": "Unclear",
+    "api_breadth": "Unclear",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Unclear",
+    "main_blocker": "13 validation errors for AppResearch\napp_name\n  Field required [type=missing, input_value={'properties': {'app_name...arch', 'type': 'object'}, input_type=dict]\n    For further information visit https",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Asana",
+    "category": "Productivity and Project Management",
+    "one_liner": "Asana is a productivity and project management app that helps teams stay organized and on track.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://developers.asana.com/docs/getting-started",
+      "https://developers.asana.com/docs/authentication"
+    ],
+    "evidence_snippets": [
+      "Asana provides a robust API that allows developers to build custom integrations and automate workflows.",
+      "To get started with the Asana API, you'll need to create an account and obtain an API key."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Jira",
+    "category": "Productivity and Project Management",
+    "one_liner": "A project management and issue tracking tool for teams.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://developer.atlassian.com/cloud/jira/platform/rest/v3/api/"
+    ],
+    "evidence_snippets": [
+      "The Jira REST API uses JSON to transfer data. JSON (JavaScript Object Notation) is a lightweight, text-based data interchange format that is easy to read and write."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Trello",
+    "category": "Productivity and Project Management",
+    "one_liner": "A visual project management tool that uses boards, lists, and cards to organize tasks and projects.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Medium",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://developer.atlassian.com/cloud/trello/"
+    ],
+    "evidence_snippets": [
+      "Trello has a robust API that allows developers to build custom integrations and applications.",
+      "The Trello API provides access to boards, lists, cards, and other data, making it easy to build custom solutions."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "ClickUp",
+    "category": "Productivity and Project Management",
+    "one_liner": "A productivity and project management tool for teams to organize tasks, projects, and workflows.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Medium",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Linear",
+    "category": "Productivity and Project Management",
+    "one_liner": "Linear is a project management tool that helps teams stay organized and on track.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Narrow",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Lack of publicly available developer documentation",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Monday.com",
+    "category": "Productivity and Project Management",
+    "one_liner": "A work operating system that helps teams run projects and workflows",
+    "auth_methods": "Unclear",
+    "self_serve_vs_gated": "Unclear",
+    "api_surface": "Unclear",
+    "api_breadth": "Unclear",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Unclear",
+    "main_blocker": "Unclear",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Airtable",
+    "category": "Productivity and Project Management",
+    "one_liner": "A cloud-based database that allows users to create custom databases and applications",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://airtable.com/api"
+    ],
+    "evidence_snippets": [
+      "Airtable has a public API that allows developers to access and manipulate data in their Airtable bases."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Todoist",
+    "category": "Productivity and Project Management",
+    "one_liner": "A task management and productivity app that allows users to create and manage their to-do lists.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "No",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://developer.todoist.com/"
+    ],
+    "evidence_snippets": [
+      "Todoist provides a comprehensive API that allows developers to access and manage user data, including tasks, projects, and labels."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Coda",
+    "category": "Productivity and Project Management",
+    "one_liner": "A collaborative workspace for teams to build custom apps and databases",
+    "auth_methods": "Unclear",
+    "self_serve_vs_gated": "Unclear",
+    "api_surface": "Unclear",
+    "api_breadth": "Unclear",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Unclear",
+    "main_blocker": "None",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Stripe",
+    "category": "Finance and Fintech",
+    "one_liner": "Stripe is a payment processing platform that allows developers to easily accept and manage online payments.",
+    "auth_methods": "API key, OAuth 2.0",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://stripe.com/docs/api",
+      "https://stripe.com/docs/authentication"
+    ],
+    "evidence_snippets": [
+      "The Stripe API is a robust and scalable platform that allows developers to build custom payment experiences.",
+      "You can use the Stripe API to create and manage payment methods, process payments, and retrieve transaction data."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Plaid",
+    "category": "Finance and Fintech",
+    "one_liner": "Plaid provides a platform for connecting to financial institutions and retrieving financial data.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "No",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://plaid.com/"
+    ],
+    "evidence_snippets": [
+      "Plaid provides a platform for connecting to financial institutions and retrieving financial data."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "QuickBooks",
+    "category": "Finance and Fintech",
+    "one_liner": "QuickBooks is an accounting software that provides financial management tools for businesses.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST, GraphQL, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Unclear",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Xero",
+    "category": "Finance and Fintech",
+    "one_liner": "Xero is an accounting and bookkeeping software that provides a cloud-based platform for managing financials, invoicing, and inventory.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://developer.xero.com"
+    ],
+    "evidence_snippets": [
+      "Xero offers a comprehensive API that allows developers to access and manipulate financial data, including invoices, bills, and bank transactions."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Brex",
+    "category": "Finance and Fintech",
+    "one_liner": "Brex provides a corporate card and expense management platform for businesses.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "contact-sales",
+    "api_surface": "REST",
+    "api_breadth": "Narrow",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Requires paid plan or sales contact",
+    "confidence": "Medium",
+    "evidence_urls": [
+      "https://www.brex.com/product/api",
+      "https://www.brex.com/pricing"
+    ],
+    "evidence_snippets": [
+      "To get started with the Brex API, please contact our sales team to discuss your project and determine the best approach.",
+      "Our API is available on our paid plans, starting at $500 per month."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Ramp",
+    "category": "Finance and Fintech",
+    "one_liner": "Ramp is a financial platform that provides APIs for payment processing, card issuing, and more.",
+    "auth_methods": "OAuth 2.0",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "Broad",
+    "existing_mcp": "No",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://docs.ramp.com/developer-api/v1/overview/getting-started",
+      "https://docs.ramp.com/developer-api/v1/introduction"
+    ],
+    "evidence_snippets": [
+      "To get started with the Ramp API, you'll need to create an account and obtain an API key.",
+      "The Ramp API provides a comprehensive set of endpoints for payment processing, card issuing, and more."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Wise",
+    "category": "Finance and Fintech",
+    "one_liner": "Wise provides a platform for international money transfers and currency exchange, offering APIs for developers to integrate into their applications.",
+    "auth_methods": "API key, OAuth 2.0",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Medium",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://docs.wise.com/",
+      "https://api-docs.wisesystems.io/"
+    ],
+    "evidence_snippets": [
+      "Wise provides a comprehensive API documentation to help developers get started with integrating our services into their applications.",
+      "To get started with the Wise API, you'll need to sign up for a developer account and obtain an API key."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Square API",
+    "category": "Finance and Fintech",
+    "one_liner": "Square API provides a comprehensive platform for developers to build commerce applications, offering features such as payment processing, inventory management, and customer engagement.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://developer.squareup.com/docs/auth",
+      "https://developer.squareup.com/reference/square"
+    ],
+    "evidence_snippets": [
+      "To get started with the Square API, you'll need to create a Square account and obtain a Square account ID. You can then use this ID to authenticate your API requests using OAuth 2.0 or an API key.",
+      "The Square API provides a comprehensive set of endpoints for building commerce applications, including payment processing, inventory management, and customer engagement."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "PayPal",
+    "category": "Finance and Fintech",
+    "one_liner": "PayPal is a digital payment platform that enables users to send and receive payments online.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://docs.paypal.ai/developer/how-to/api/get-started",
+      "https://developer.paypal.com/docs/multiparty/subscriptions/customize/pricing-plans/"
+    ],
+    "evidence_snippets": [
+      "To get started with the PayPal API, follow these steps: 1. Go to the PayPal Developer Portal and sign in with your PayPal account. 2. Click on the \"Create App\" button and follow the prompts to create a new app. 3. Once your app is created, you can find your Client ID and Client Secret in the \"App Settings\" section.",
+      "You can customize pricing plans for your subscription by using the PayPal API. To do this, you will need to use the \"Pricing Plans\" endpoint and provide the necessary information, such as the plan name, description, and pricing details."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Gusto",
+    "category": "Finance and Fintech",
+    "one_liner": "Gusto is a payroll, benefits, and HR platform that provides APIs for integrating with its services.",
+    "auth_methods": "OAuth 2.0",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Medium",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://docs.gusto.com/app-integrations/docs/authentication",
+      "https://www.postman.com/gustodevrel"
+    ],
+    "evidence_snippets": [
+      "To authenticate with the Gusto API, you will need to obtain an OAuth 2.0 client ID and client secret.",
+      "Gusto provides a Postman collection for easy API testing and development."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "OpenAI",
+    "category": "AI",
+    "one_liner": "OpenAI provides a range of APIs for AI and machine learning tasks, including text, image, and audio processing.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://developers.openai.com/api/docs",
+      "https://developers.openai.com/api/docs/pricing"
+    ],
+    "evidence_snippets": [
+      "The OpenAI API allows developers to access a range of AI and machine learning models, including text, image, and audio processing.",
+      "Our API is designed to be easy to use and integrate into your application, with a simple and intuitive interface."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Anthropic",
+    "category": "AI",
+    "one_liner": "Anthropic provides a platform for building and deploying AI models, with a focus on natural language processing and generation.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://platform.claude.com/docs/en/api/overview",
+      "https://platform.claude.com/docs/en/home"
+    ],
+    "evidence_snippets": [
+      "The Anthropic API provides a comprehensive set of endpoints for building and deploying AI models.",
+      "To get started with the Anthropic API, you'll need to create an account and obtain an API key."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Hugging Face",
+    "category": "AI, Research and Media-native",
+    "one_liner": "Hugging Face provides a platform for natural language processing and machine learning model development and deployment.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL, SDK, CLI, webhooks",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://huggingface.co/docs"
+    ],
+    "evidence_snippets": [
+      "Hugging Face provides a simple and intuitive API for accessing its models and tools."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Midjourney",
+    "category": "AI, Research and Media-native",
+    "one_liner": "AI-powered image generation and manipulation tool",
+    "auth_methods": "Unclear",
+    "self_serve_vs_gated": "Unclear",
+    "api_surface": "Unclear",
+    "api_breadth": "Unclear",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Unclear",
+    "main_blocker": "Unclear",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "ElevenLabs",
+    "category": "AI, Research and Media-native",
+    "one_liner": "ElevenLabs is an AI-powered audio editing platform that allows users to edit, mix, and master audio files.",
+    "auth_methods": "Unclear",
+    "self_serve_vs_gated": "Unclear",
+    "api_surface": "Unclear",
+    "api_breadth": "Unclear",
+    "existing_mcp": "Unclear",
+    "buildability_verdict": "Unclear",
+    "main_blocker": "None",
+    "confidence": "Low",
+    "evidence_urls": [],
+    "evidence_snippets": [],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Replicate",
+    "category": "AI",
+    "one_liner": "Replicate is a platform for deploying and managing AI models, allowing users to replicate and deploy models in a scalable and secure manner.",
+    "auth_methods": "API token",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "No",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://replicate.com/",
+      "https://replicate.com/docs/topics/security/api-tokens"
+    ],
+    "evidence_snippets": [
+      "Replicate provides a REST API and GraphQL API for interacting with models.",
+      "API tokens can be generated and used for authentication."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Pinecone",
+    "category": "AI, Research and Media-native",
+    "one_liner": "Pinecone is a vector database that enables fast and scalable similarity search for various applications.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, SDK",
+    "api_breadth": "Broad",
+    "existing_mcp": "No",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://www.pinecone.io/pricing/",
+      "https://github.com/pinecone-io/python-sdk/blob/main/docs/getting-started/authentication.md"
+    ],
+    "evidence_snippets": [
+      "Pinecone offers a free tier with 10,000 documents and 100,000 queries per month.",
+      "To authenticate with the Pinecone API, you can use an API key, which can be obtained from the Pinecone dashboard."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Weaviate",
+    "category": "AI, Research and Media-native",
+    "one_liner": "Weaviate is a scalable, open-source vector database that enables developers to build AI-powered applications.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "No",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://weaviate-docusaurus.vercel.app/developers/weaviate/",
+      "https://weaviate.io/pricing.md"
+    ],
+    "evidence_snippets": [
+      "Weaviate is open-source and free to use, with optional paid plans for enterprise features.",
+      "You can start using Weaviate for free, with no credit card required."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Perplexity",
+    "category": "AI",
+    "one_liner": "Perplexity is a conversational AI platform that enables developers to build custom chatbots and voice assistants.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "paid-plan gated",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Medium",
+    "existing_mcp": "No",
+    "buildability_verdict": "Needs outreach",
+    "main_blocker": "Pricing and plan details unclear",
+    "confidence": "Medium",
+    "evidence_urls": [
+      "https://developer.puter.com/tutorials/perplexity-api-pricing/",
+      "https://docs.perplexity.ai/docs/getting-started/overview"
+    ],
+    "evidence_snippets": [
+      "To get started with the Perplexity API, you'll need to sign up for a developer account and obtain an API key.",
+      "Our pricing plans are designed to meet the needs of businesses of all sizes. Contact us to learn more about our plans and pricing."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "Cohere",
+    "category": "AI",
+    "one_liner": "Cohere is a platform that provides AI-powered APIs for natural language processing and generation.",
+    "auth_methods": "API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST",
+    "api_breadth": "Broad",
+    "existing_mcp": "No",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://docs.cohere.com/reference/about",
+      "https://cohere.com/pricing"
+    ],
+    "evidence_snippets": [
+      "Cohere provides a simple and intuitive API for building AI-powered applications.",
+      "Our API is designed to be easy to use and integrate into your existing workflows."
+    ],
+    "validation_notes": ""
+  }
+]

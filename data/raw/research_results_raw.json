@@ -1,0 +1,46 @@
+[
+  {
+    "app_name": "Salesforce",
+    "category": "CRM and Sales",
+    "one_liner": "Salesforce is a cloud-based CRM platform that provides sales, marketing, and customer service tools.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "self-serve",
+    "api_surface": "REST, SOAP, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build now",
+    "main_blocker": "None",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://developer.salesforce.com/docs/apis",
+      "https://developer.salesforce.com/docs/atlas.en-us.revenue_lifecycle_management_dev_guide.meta/revenue_lifecycle_management_dev_guide/pricing_business_apis.htm"
+    ],
+    "evidence_snippets": [
+      "Salesforce provides APIs for various services, including sales, marketing, and customer service.",
+      "The pricing for Business APIs is based on the number of API calls made per month."
+    ],
+    "validation_notes": ""
+  },
+  {
+    "app_name": "HubSpot",
+    "category": "CRM and Sales",
+    "one_liner": "HubSpot is a CRM and sales platform that provides APIs for integration and customization.",
+    "auth_methods": "OAuth 2.0, API key",
+    "self_serve_vs_gated": "paid-plan gated",
+    "api_surface": "REST, GraphQL",
+    "api_breadth": "Broad",
+    "existing_mcp": "Yes",
+    "buildability_verdict": "Build with limitations",
+    "main_blocker": "Pricing and plan limitations",
+    "confidence": "High",
+    "evidence_urls": [
+      "https://www.hubbase.io/blog/hubspot-integration-pricing",
+      "https://developers.hubspot.com/docs/developer-tooling/platform/apis-by-tier"
+    ],
+    "evidence_snippets": [
+      "HubSpot offers a range of pricing plans, including a free plan, as well as paid plans with varying levels of API access.",
+      "The HubSpot API is tiered, with different levels of access and pricing depending on the plan you're on."
+    ],
+    "validation_notes": ""
+  }
+]

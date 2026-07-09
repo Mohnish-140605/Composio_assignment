@@ -1,0 +1,11 @@
+[project]
+name = "composio-product-ops-research"
+version = "0.1.0"
+description = "API buildability research agent for a Product Ops take-home assignment"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+
+[tool.black]
+line-length = 100

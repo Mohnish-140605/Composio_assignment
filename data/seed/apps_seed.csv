@@ -1,0 +1,101 @@
+Category,App Name
+CRM and Sales,Salesforce
+CRM and Sales,HubSpot
+CRM and Sales,Pipedrive
+CRM and Sales,Zoho CRM
+CRM and Sales,Close
+CRM and Sales,Freshsales
+CRM and Sales,Keap
+CRM and Sales,Copper
+CRM and Sales,Insightly
+CRM and Sales,Nimble
+Support and Helpdesk,Zendesk
+Support and Helpdesk,Freshdesk
+Support and Helpdesk,Intercom
+Support and Helpdesk,Help Scout
+Support and Helpdesk,Front
+Support and Helpdesk,Gorgias
+Support and Helpdesk,Kustomer
+Support and Helpdesk,Gladly
+Support and Helpdesk,Zohodesk
+Support and Helpdesk,Kayako
+Communications and Messaging,Slack
+Communications and Messaging,Microsoft Teams
+Communications and Messaging,Discord
+Communications and Messaging,Twilio
+Communications and Messaging,Zoom
+Communications and Messaging,WhatsApp Business
+Communications and Messaging,Telegram
+Communications and Messaging,Sendbird
+Communications and Messaging,Mattermost
+Communications and Messaging,RingCentral
+"Marketing, Ads, Email and Social",Mailchimp
+"Marketing, Ads, Email and Social",ActiveCampaign
+"Marketing, Ads, Email and Social",SendGrid
+"Marketing, Ads, Email and Social",Twitter API
+"Marketing, Ads, Email and Social",Facebook Graph API
+"Marketing, Ads, Email and Social",LinkedIn Marketing
+"Marketing, Ads, Email and Social",Klaviyo
+"Marketing, Ads, Email and Social",Marketo
+"Marketing, Ads, Email and Social",Buffer
+"Marketing, Ads, Email and Social",Hootsuite
+Ecommerce,Shopify
+Ecommerce,WooCommerce
+Ecommerce,BigCommerce
+Ecommerce,Magento
+Ecommerce,Stripe Checkout
+Ecommerce,Square
+Ecommerce,Etsy API
+Ecommerce,Gumroad
+Ecommerce,Lemon Squeezy
+Ecommerce,Snipcart
+"Data, SEO and Scraping",Ahrefs
+"Data, SEO and Scraping",Semrush
+"Data, SEO and Scraping",Clearbit
+"Data, SEO and Scraping",Apollo.io
+"Data, SEO and Scraping",Scrapingbee
+"Data, SEO and Scraping",Apify
+"Data, SEO and Scraping",Moz
+"Data, SEO and Scraping",SerpApi
+"Data, SEO and Scraping",Hunter.io
+"Data, SEO and Scraping",BrightData
+"Developer, Infra and Data platforms",GitHub
+"Developer, Infra and Data platforms",GitLab
+"Developer, Infra and Data platforms",AWS
+"Developer, Infra and Data platforms",Google Cloud
+"Developer, Infra and Data platforms",Supabase
+"Developer, Infra and Data platforms",Vercel
+"Developer, Infra and Data platforms",Netlify
+"Developer, Infra and Data platforms",Datadog
+"Developer, Infra and Data platforms",Snowflake
+"Developer, Infra and Data platforms",Sentry
+Productivity and Project Management,Notion
+Productivity and Project Management,Asana
+Productivity and Project Management,Jira
+Productivity and Project Management,Trello
+Productivity and Project Management,ClickUp
+Productivity and Project Management,Linear
+Productivity and Project Management,Monday.com
+Productivity and Project Management,Airtable
+Productivity and Project Management,Todoist
+Productivity and Project Management,Coda
+Finance and Fintech,Stripe
+Finance and Fintech,Plaid
+Finance and Fintech,QuickBooks
+Finance and Fintech,Xero
+Finance and Fintech,Brex
+Finance and Fintech,Ramp
+Finance and Fintech,Wise
+Finance and Fintech,Square API
+Finance and Fintech,PayPal
+Finance and Fintech,Gusto
+"AI, Research and Media-native",OpenAI
+"AI, Research and Media-native",Anthropic
+"AI, Research and Media-native",Hugging Face
+"AI, Research and Media-native",Midjourney
+"AI, Research and Media-native",ElevenLabs
+"AI, Research and Media-native",Replicate
+"AI, Research and Media-native",Pinecone
+"AI, Research and Media-native",Weaviate
+"AI, Research and Media-native",Perplexity
+"AI, Research and Media-native",Cohere

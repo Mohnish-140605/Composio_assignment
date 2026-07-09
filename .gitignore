@@ -1,0 +1,12 @@
+# Environment variables (contains sensitive API keys)
+.env
+
+# Python compilation files
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+
+# Note: data/ and output/ directories are deliberately NOT ignored 
+# so that the final reports and HTML outputs are visible on GitHub 
+# for assignment review.

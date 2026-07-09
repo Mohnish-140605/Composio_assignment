@@ -1,0 +1,56 @@
+{
+  "top_five_findings": [
+    "51/100 apps are 'Build now' — ready to build as agent toolkits today",
+    "43/100 apps need outreach or partnership before building",
+    "52/100 apps offer self-serve developer credentials (no sales call needed)",
+    "39/100 apps require contacting sales — a significant barrier for rapid toolkit development",
+    "Top categories for easy wins: DevOps, AI/ML, and E-commerce tools dominate the 'Build now' list"
+  ],
+  "common_blockers": [
+    "documentation",
+    "developer",
+    "publicly",
+    "available",
+    "unclear"
+  ],
+  "easy_wins": [
+    "Salesforce",
+    "Zendesk",
+    "Freshdesk",
+    "Slack",
+    "Microsoft Teams",
+    "Discord",
+    "Twilio",
+    "Zoom",
+    "Telegram",
+    "Mailchimp",
+    "SendGrid",
+    "Twitter API",
+    "Facebook Graph API",
+    "Shopify",
+    "WooCommerce",
+    "BigCommerce",
+    "Magento",
+    "Stripe Checkout",
+    "Square",
+    "Scrapingbee"
+  ],
+  "outreach_targets": [
+    "HubSpot",
+    "Pipedrive",
+    "Zoho CRM",
+    "Close",
+    "Freshsales",
+    "Keap",
+    "Copper",
+    "Insightly",
+    "Nimble",
+    "Intercom",
+    "Help Scout",
+    "Front",
+    "Gorgias",
+    "Kustomer",
+    "Gladly"
+  ],
+  "overall_summary": "Across 100 apps, 51 can be built as agent toolkits today, 43 need partnership outreach, and 6 remain unclear. 52 apps offer free self-serve API access. The largest opportunity lies in DevOps, AI/ML, and E-commerce categories where open APIs dominate."
+}

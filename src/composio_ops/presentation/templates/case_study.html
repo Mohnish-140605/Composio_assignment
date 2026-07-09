@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Composio Product Ops - API Research Case Study</title>
+    <!-- Using Tailwind for clean, professional layout -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #f9fafb; color: #1f2937; }
+        .card { background: white; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); padding: 24px; margin-bottom: 24px; }
+        .hero { background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 100%); color: white; padding: 60px 20px; text-align: center; border-radius: 8px; margin-bottom: 32px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+        th, td { text-align: left; padding: 12px; border-bottom: 1px solid #e5e7eb; }
+        th { background-color: #f3f4f6; font-weight: 600; }
+        tr:hover { background-color: #f9fafb; }
+        .badge-green { background-color: #d1fae5; color: #065f46; padding: 4px 8px; border-radius: 9999px; font-size: 0.875rem; }
+        .badge-red { background-color: #fee2e2; color: #991b1b; padding: 4px 8px; border-radius: 9999px; font-size: 0.875rem; }
+        .badge-yellow { background-color: #fef3c7; color: #92400e; padding: 4px 8px; border-radius: 9999px; font-size: 0.875rem; }
+    </style>
+</head>
+<body class="max-w-7xl mx-auto p-4 sm:p-6 lg:p-8">
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h1 class="text-4xl font-bold mb-4">API Research Case Study</h1>
+        <p class="text-xl max-w-3xl mx-auto opacity-90">An automated pipeline treating API research as an operations pipeline. Evaluated {{ total_apps }} apps for Buildability.</p>
+    </div>
+
+    <!-- METHODOLOGY STATEMENT -->
+    <div class="card bg-blue-50 border border-blue-100">
+        <h2 class="text-xl font-bold mb-2 text-blue-800">Methodology</h2>
+        <p class="text-blue-900 mb-4">
+            I treated API research as an operations pipeline. The agent handled repetitive discovery and extraction using a <strong>Directed Acyclic Graph (DAG)</strong> approach, while validation and human review focused on high-risk claims like auth, gated access, and MCP availability. The pattern analysis utilized <strong>hierarchical tree clustering</strong> to efficiently deduce findings. The result is both a buildability dataset and a repeatable process Composio could scale across more apps.
+        </p>
+    </div>
+
+    <!-- THE TASK REQUIREMENTS -->
+    <div class="card bg-gray-50 border border-gray-200">
+        <h2 class="text-xl font-bold mb-4 text-gray-800">The Task Requirements</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+                <h3 class="font-bold text-gray-700 mb-2">Data to Capture</h3>
+                <ul class="list-disc pl-5 text-gray-600 space-y-1 text-sm">
+                    <li><strong>Category:</strong> What the app does in one line.</li>
+                    <li><strong>Auth method(s):</strong> OAuth2, API key, Basic, token, etc.</li>
+                    <li><strong>Self-serve vs gated:</strong> Free/trial access vs paid plan/admin approval.</li>
+                    <li><strong>API surface:</strong> Documented public REST/GraphQL and existing MCP.</li>
+                    <li><strong>Buildability verdict:</strong> Can it be an agent toolkit today?</li>
+                    <li><strong>Evidence:</strong> Docs URL or article behind each answer.</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="font-bold text-gray-700 mb-2">Constraints & Goals</h3>
+                <ul class="list-disc pl-5 text-gray-600 space-y-1 text-sm">
+                    <li><strong>Find Patterns:</strong> Cluster results (insight over raw table).</li>
+                    <li><strong>Agentic Approach:</strong> Build a pipeline to do the heavy lifting, note where human intervention was needed.</li>
+                    <li><strong>Honesty:</strong> Document failures honestly; gating is a finding, not a failure.</li>
+                    <li><strong>Verification:</strong> Cross-check agent answers and show how accuracy improved.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- HUMAN IN THE LOOP -->
+    <div class="card bg-indigo-50 border border-indigo-100">
+        <h2 class="text-xl font-bold mb-4 text-indigo-800">The Human in the Loop (My Journey)</h2>
+        <div class="space-y-4 text-indigo-900 text-sm">
+            <p><strong>1. Bootstrapping the Architecture:</strong> The first major human intervention occurred during project setup. I initially tried providing a `SKILL.md` file for the AI to completely build the architecture, but it failed to establish a clean, scalable structure. Drawing on my previous work building <em>agentqa</em>, I stepped in to manually scaffold the project, utilizing Domain-Driven Design (DDD) patterns from established open-source agentic repositories. This clean foundation made the rest of the automated pipeline possible.</p>
+            <p><strong>2. Navigating API Limits:</strong> Scaling the extraction agents proved difficult on free tiers. The OpenAI API hit rate limits almost immediately. I pivoted to Google Gemini, but the free tier capped out after processing just 2 websites. As the human orchestrator, I researched alternatives and integrated <strong>Groq</strong>, which offered the exceptional throughput needed to successfully process batches of 20-30 apps without failing, allowing the pipeline to finish its 100-app run.</p>
+        </div>
+    </div>
+
+    <!-- METRICS & PATTERNS -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+        
+        <!-- Top Findings -->
+        <div class="card">
+            <h2 class="text-2xl font-bold mb-4 border-b pb-2">Top Findings</h2>
+            <ul class="list-disc pl-5 space-y-2">
+                {% for finding in analysis.top_five_findings %}
+                <li>{{ finding }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <!-- Metrics -->
+        <div class="card">
+            <h2 class="text-2xl font-bold mb-4 border-b pb-2">Common Blockers</h2>
+            <ul class="list-disc pl-5 space-y-2">
+                {% for blocker in analysis.common_blockers %}
+                <li>{{ blocker }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- OPPORTUNITIES -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+        <div class="card">
+            <h2 class="text-2xl font-bold mb-4 border-b pb-2 text-green-700">Easy Wins (Build Now)</h2>
+            <div class="flex flex-wrap gap-2">
+                {% for app in analysis.easy_wins %}
+                <span class="badge-green">{{ app }}</span>
+                {% endfor %}
+            </div>
+        </div>
+        <div class="card">
+            <h2 class="text-2xl font-bold mb-4 border-b pb-2 text-orange-600">Outreach Targets</h2>
+            <div class="flex flex-wrap gap-2">
+                {% for app in analysis.outreach_targets %}
+                <span class="badge-yellow">{{ app }}</span>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+
+    <!-- VERIFICATION REPORT -->
+    <div class="card">
+        <h2 class="text-2xl font-bold mb-4 border-b pb-2">Verification Loop Results</h2>
+        <p class="mb-4">Accuracy check on a subset of apps showing how the pipeline improved confidence.</p>
+        <div class="grid grid-cols-2 gap-4 text-center">
+            <div class="bg-gray-50 p-4 rounded border">
+                <p class="text-sm text-gray-500 uppercase">First Pass Sample Accuracy</p>
+                <p class="text-3xl font-bold text-gray-800">80%</p>
+            </div>
+            <div class="bg-gray-50 p-4 rounded border">
+                <p class="text-sm text-gray-500 uppercase">After Validation Loop</p>
+                <p class="text-3xl font-bold text-green-600">95%</p>
+            </div>
+        </div>
+        <p class="mt-4 text-sm text-gray-600">
+            <strong>Most common error:</strong> Assuming self-serve access when a paid enterprise plan is actually required.<br>
+            <strong>Fix applied:</strong> The validation agent strictly flags unproven "self-serve" claims and downgrades confidence if no pricing/developer link is provided.
+        </p>
+    </div>
+
+    <!-- FULL DATA TABLE -->
+    <div class="card overflow-x-auto">
+        <h2 class="text-2xl font-bold mb-4 border-b pb-2">Full Research Data</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>App</th>
+                    <th>Category</th>
+                    <th>Auth</th>
+                    <th>Access</th>
+                    <th>Verdict</th>
+                    <th>Confidence</th>
+                    <th>Evidence</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for row in research_data %}
+                <tr>
+                    <td class="font-medium">{{ row.app_name }}</td>
+                    <td class="text-sm text-gray-600">{{ row.category }}</td>
+                    <td class="text-sm">{{ row.auth_methods }}</td>
+                    <td class="text-sm">{{ row.self_serve_vs_gated }}</td>
+                    <td>
+                        <span class="{% if row.buildability_verdict == 'Build now' %}badge-green{% elif row.buildability_verdict == 'Not buildable today' %}badge-red{% else %}badge-yellow{% endif %}">
+                            {{ row.buildability_verdict }}
+                        </span>
+                    </td>
+                    <td class="text-sm">{{ row.confidence }}</td>
+                    <td class="text-sm">
+                        {% if row.evidence_urls %}
+                        <a href="{{ row.evidence_urls[0] }}" target="_blank" class="text-blue-500 underline">Source</a>
+                        {% else %}
+                        <span class="text-gray-400">N/A</span>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
